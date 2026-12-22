@@ -1,0 +1,1 @@
+pwsh.exe -WorkingDirectory "C:\usr\waga" -ExecutionPolicy ByPass "C:\usr\waga\waga.ps1"
